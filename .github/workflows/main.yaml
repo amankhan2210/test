@@ -25,11 +25,11 @@ jobs:
 
       - name: Build Backend
         run: |
-          docker build -t amankhan22/backend:latest ./
+          docker build -t amankhan22/test:latest ./
 
       - name: Push Backend
         run: |
-          docker push amankhan22/backend:latest
+          docker push amankhan22/test:latest
 
       - name: Deploy to VPS
         uses: appleboy/ssh-action@v1.2.2
