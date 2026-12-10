@@ -3,7 +3,7 @@ services:
     image: amankhan22/test:latest
     container_name: backend
     ports:
-      - "3000:3000"                              
+      - "3000:3000"
     env_file:
       - .env
     depends_on:
