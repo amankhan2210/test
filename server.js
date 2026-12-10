@@ -1,6 +1,6 @@
 const app = require('./src/app')
 const connectDB = require('./src/configs/database')
-// const redis = require("./src/configs/redis")
+const redis = require("./src/configs/redis")
 
 connectDB()
 
