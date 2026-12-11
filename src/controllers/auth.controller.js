@@ -7,7 +7,7 @@ async function register(req, res) {
         if (!username || typeof username !== "string") return res.status(400).json({success: false,message: "Valid username is required"})
         if (!password || typeof password !== "string") return res.status(400).json({success: false,message: "Valid password is required"})     
 
-        return res.status(200).json({success: true,message: "successfully Test done",data: {email,username}})
+        return res.status(200).json({success: true,message: "successfully Pushed",data: {email,username,password}})
     }
     catch (error) {
         console.error("OTP Error:", error)
